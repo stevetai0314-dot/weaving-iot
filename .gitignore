@@ -1,0 +1,3 @@
+# 含廠內問題、密碼或生產資料的東西都放 private/，不上傳
+private/
+*.jsonl
